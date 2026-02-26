@@ -62,8 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
     <div class="container">
         <header>
-            <h1>🏨 Hotel Reservation System</h1>
-            <p>Manage your hotel operations efficiently</p>
+            <h1> Hotel Reservation System</h1>
         </header>
         
         <nav>
